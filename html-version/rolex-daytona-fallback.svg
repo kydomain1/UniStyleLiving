@@ -1,0 +1,38 @@
+<!-- Rolex Daytona 备用图片占位符 -->
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="#1a1a1a"/>
+  
+  <!-- 表盘外圈 -->
+  <circle cx="400" cy="300" r="150" stroke="#D4AF37" stroke-width="4" fill="none"/>
+  
+  <!-- 表盘 -->
+  <circle cx="400" cy="300" r="140" fill="#2a2a2a"/>
+  
+  <!-- 刻度 -->
+  <g stroke="#D4AF37" stroke-width="2">
+    <line x1="400" y1="170" x2="400" y2="180"/>
+    <line x1="400" y1="420" x2="400" y2="430"/>
+    <line x1="270" y1="300" x2="280" y2="300"/>
+    <line x1="520" y1="300" x2="530" y2="300"/>
+  </g>
+  
+  <!-- 指针 -->
+  <g stroke="#D4AF37" stroke-width="3" stroke-linecap="round">
+    <line x1="400" y1="300" x2="400" y2="220"/>
+    <line x1="400" y1="300" x2="450" y2="280"/>
+  </g>
+  
+  <!-- 中心点 -->
+  <circle cx="400" cy="300" r="8" fill="#D4AF37"/>
+  
+  <!-- 副表盘 -->
+  <circle cx="350" cy="250" r="30" stroke="#D4AF37" stroke-width="1" fill="none"/>
+  <circle cx="450" cy="250" r="30" stroke="#D4AF37" stroke-width="1" fill="none"/>
+  <circle cx="400" cy="350" r="30" stroke="#D4AF37" stroke-width="1" fill="none"/>
+  
+  <!-- 文字 -->
+  <text x="400" y="500" text-anchor="middle" fill="#D4AF37" font-family="serif" font-size="32" font-weight="bold">ROLEX</text>
+  <text x="400" y="540" text-anchor="middle" fill="#999" font-family="serif" font-size="20">COSMOGRAPH DAYTONA</text>
+</svg>
+

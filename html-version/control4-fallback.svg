@@ -1,0 +1,79 @@
+<!-- Control4 智能家居控制系统备用图片 -->
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="#1a1a1a"/>
+  
+  <!-- 智能家居控制面板主框架 -->
+  <rect x="100" y="100" width="600" height="400" rx="20" fill="#2a2a2a" stroke="#D4AF37" stroke-width="2"/>
+  
+  <!-- 屏幕区域 -->
+  <rect x="120" y="120" width="560" height="300" rx="10" fill="#000"/>
+  
+  <!-- Control4 Logo区域 -->
+  <rect x="140" y="140" width="120" height="40" fill="#D4AF37"/>
+  <text x="200" y="165" text-anchor="middle" fill="#000" font-family="Arial" font-size="16" font-weight="bold">Control4</text>
+  
+  <!-- 主要控制区域 -->
+  <g fill="#333" stroke="#D4AF37" stroke-width="1">
+    <!-- 照明控制 -->
+    <rect x="140" y="200" width="150" height="80" rx="8"/>
+    <circle cx="165" cy="230" r="8" fill="#D4AF37"/>
+    <text x="190" y="220" fill="#D4AF37" font-family="Arial" font-size="14">Lighting</text>
+    <text x="190" y="240" fill="#999" font-family="Arial" font-size="12">Living Room: 75%</text>
+    <text x="190" y="255" fill="#999" font-family="Arial" font-size="12">Kitchen: 100%</text>
+    
+    <!-- 气候控制 -->
+    <rect x="310" y="200" width="150" height="80" rx="8"/>
+    <circle cx="335" cy="230" r="8" fill="#D4AF37"/>
+    <text x="360" y="220" fill="#D4AF37" font-family="Arial" font-size="14">Climate</text>
+    <text x="360" y="240" fill="#999" font-family="Arial" font-size="12">Temperature: 72°F</text>
+    <text x="360" y="255" fill="#999" font-family="Arial" font-size="12">Humidity: 45%</text>
+    
+    <!-- 安防系统 -->
+    <rect x="480" y="200" width="150" height="80" rx="8"/>
+    <circle cx="505" cy="230" r="8" fill="#D4AF37"/>
+    <text x="530" y="220" fill="#D4AF37" font-family="Arial" font-size="14">Security</text>
+    <text x="530" y="240" fill="#999" font-family="Arial" font-size="12">Status: Armed</text>
+    <text x="530" y="255" fill="#999" font-family="Arial" font-size="12">All Zones: OK</text>
+    
+    <!-- 娱乐系统 -->
+    <rect x="140" y="300" width="150" height="80" rx="8"/>
+    <circle cx="165" cy="330" r="8" fill="#D4AF37"/>
+    <text x="190" y="320" fill="#D4AF37" font-family="Arial" font-size="14">Entertainment</text>
+    <text x="190" y="340" fill="#999" font-family="Arial" font-size="12">Music: Playing</text>
+    <text x="190" y="355" fill="#999" font-family="Arial" font-size="12">Volume: 65%</text>
+    
+    <!-- 场景控制 -->
+    <rect x="310" y="300" width="320" height="80" rx="8"/>
+    <text x="470" y="320" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="14">Quick Scenes</text>
+    <rect x="330" y="335" width="60" height="25" rx="5" fill="#D4AF37"/>
+    <text x="360" y="350" text-anchor="middle" fill="#000" font-family="Arial" font-size="10">Evening</text>
+    <rect x="400" y="335" width="60" height="25" rx="5" fill="#333"/>
+    <text x="430" y="350" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="10">Movie</text>
+    <rect x="470" y="335" width="60" height="25" rx="5" fill="#333"/>
+    <text x="500" y="350" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="10">Party</text>
+    <rect x="540" y="335" width="60" height="25" rx="5" fill="#333"/>
+    <text x="570" y="350" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="10">Sleep</text>
+  </g>
+  
+  <!-- 控制按钮 -->
+  <g fill="#444">
+    <circle cx="150" cy="460" r="15"/>
+    <circle cx="200" cy="460" r="15"/>
+    <circle cx="250" cy="460" r="15"/>
+    <circle cx="550" cy="460" r="15"/>
+    <circle cx="600" cy="460" r="15"/>
+    <circle cx="650" cy="460" r="15"/>
+  </g>
+  
+  <!-- 状态指示灯 -->
+  <g fill="#D4AF37">
+    <circle cx="120" cy="480" r="3"/>
+    <circle cx="680" cy="480" r="3"/>
+  </g>
+  
+  <!-- 底部品牌信息 -->
+  <text x="400" y="540" text-anchor="middle" fill="#D4AF37" font-family="serif" font-size="24" font-weight="bold">Control4 OS 3</text>
+  <text x="400" y="565" text-anchor="middle" fill="#999" font-family="Arial" font-size="16">Smart Home Automation System</text>
+</svg>
+

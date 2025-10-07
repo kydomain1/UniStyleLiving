@@ -1,0 +1,89 @@
+<!-- Capital One Venture X 信用卡备用图片 -->
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="#1a1a1a"/>
+  
+  <!-- 信用卡主体 -->
+  <rect x="150" y="200" width="500" height="320" rx="25" fill="#2a2a2a" stroke="#D4AF37" stroke-width="3"/>
+  
+  <!-- 卡片渐变背景 -->
+  <defs>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a3a3a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a2a2a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="150" y="200" width="500" height="320" rx="25" fill="url(#cardGradient)"/>
+  
+  <!-- Capital One Logo 区域 -->
+  <rect x="180" y="230" width="150" height="40" fill="#D4AF37"/>
+  <text x="255" y="255" text-anchor="middle" fill="#000" font-family="Arial" font-size="18" font-weight="bold">Capital One</text>
+  
+  <!-- Venture X 标识 -->
+  <text x="180" y="295" fill="#D4AF37" font-family="serif" font-size="24" font-weight="bold">VENTURE X</text>
+  
+  <!-- 芯片 -->
+  <rect x="180" y="320" width="40" height="30" rx="5" fill="#D4AF37"/>
+  <rect x="185" y="325" width="30" height="20" rx="3" fill="#333"/>
+  <g stroke="#D4AF37" stroke-width="1">
+    <line x1="190" y1="330" x2="210" y2="330"/>
+    <line x1="190" y1="335" x2="210" y2="335"/>
+    <line x1="190" y1="340" x2="210" y2="340"/>
+  </g>
+  
+  <!-- 非接触支付标志 -->
+  <g stroke="#D4AF37" stroke-width="2" fill="none">
+    <circle cx="580" cy="335" r="12"/>
+    <circle cx="580" cy="335" r="16"/>
+    <circle cx="580" cy="335" r="20"/>
+  </g>
+  
+  <!-- 卡号 (模拟) -->
+  <g fill="#D4AF37" font-family="monospace" font-size="20">
+    <text x="180" y="385">0000</text>
+    <text x="250" y="385">0000</text>
+    <text x="320" y="385">0000</text>
+    <text x="390" y="385">0000</text>
+  </g>
+  
+  <!-- 持卡人信息 -->
+  <text x="180" y="415" fill="#999" font-family="Arial" font-size="10">GOOD THRU</text>
+  <text x="180" y="430" fill="#D4AF37" font-family="monospace" font-size="14">12/29</text>
+  
+  <text x="280" y="415" fill="#999" font-family="Arial" font-size="10">CARDHOLDER NAME</text>
+  <text x="280" y="430" fill="#D4AF37" font-family="Arial" font-size="14">YOUR NAME HERE</text>
+  
+  <!-- Mastercard/Visa Logo区域 -->
+  <circle cx="570" cy="460" r="20" fill="#D4AF37"/>
+  <text x="570" y="465" text-anchor="middle" fill="#000" font-family="Arial" font-size="10" font-weight="bold">VISA</text>
+  
+  <!-- 卡片特色标识 -->
+  <rect x="180" y="460" width="200" height="25" fill="#333" rx="5"/>
+  <text x="280" y="477" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="12" font-weight="bold">2X MILES ON EVERYTHING</text>
+  
+  <!-- 年费信息 -->
+  <rect x="420" y="460" width="120" height="25" fill="#333" rx="5"/>
+  <text x="480" y="477" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="12" font-weight="bold">$395 ANNUAL FEE</text>
+  
+  <!-- 旅行积分特色 -->
+  <g fill="#D4AF37">
+    <circle cx="200" cy="340" r="3"/>
+    <circle cx="210" cy="345" r="3"/>
+    <circle cx="220" cy="340" r="3"/>
+    <text x="240" y="345" font-family="Arial" font-size="10">Travel Rewards</text>
+  </g>
+  
+  <!-- 底部品牌信息 -->
+  <text x="400" y="560" text-anchor="middle" fill="#D4AF37" font-family="serif" font-size="24" font-weight="bold">Capital One Venture X</text>
+  <text x="400" y="585" text-anchor="middle" fill="#999" font-family="Arial" font-size="16">Premium Travel Rewards Card</text>
+  
+  <!-- 装饰性元素 -->
+  <g fill="#D4AF37" opacity="0.3">
+    <circle cx="120" cy="150" r="4"/>
+    <circle cx="680" cy="170" r="4"/>
+    <circle cx="100" cy="450" r="4"/>
+    <circle cx="720" cy="480" r="4"/>
+  </g>
+</svg>
+

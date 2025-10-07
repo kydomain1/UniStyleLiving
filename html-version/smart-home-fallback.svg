@@ -1,0 +1,96 @@
+<!-- 智能家居控制系统备用图片 -->
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="#1a1a1a"/>
+  
+  <!-- 智能家居控制面板主体 -->
+  <rect x="150" y="100" width="500" height="400" rx="25" fill="#2a2a2a" stroke="#D4AF37" stroke-width="3"/>
+  
+  <!-- 面板渐变背景 -->
+  <defs>
+    <linearGradient id="panelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3a3a3a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a2a2a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="150" y="100" width="500" height="400" rx="25" fill="url(#panelGradient)"/>
+  
+  <!-- 屏幕区域 -->
+  <rect x="180" y="130" width="440" height="250" rx="15" fill="#000"/>
+  <rect x="185" y="135" width="430" height="240" rx="10" fill="#0a0a0a"/>
+  
+  <!-- 状态指示灯 -->
+  <circle cx="200" cy="150" r="8" fill="#00ff00"/>
+  <text x="220" y="155" fill="#D4AF37" font-family="Arial" font-size="14" font-weight="bold">SYSTEM ONLINE</text>
+  
+  <!-- 温度显示 -->
+  <text x="200" y="185" fill="#D4AF37" font-family="Arial" font-size="16">CLIMATE CONTROL</text>
+  <rect x="200" y="195" width="200" height="40" rx="5" fill="#333"/>
+  <text x="280" y="220" text-anchor="middle" fill="#00ff00" font-family="monospace" font-size="24" font-weight="bold">72°F</text>
+  
+  <!-- 照明控制 -->
+  <text x="200" y="265" fill="#D4AF37" font-family="Arial" font-size="16">LIGHTING ZONES</text>
+  <g>
+    <rect x="200" y="275" width="60" height="30" rx="3" fill="#ffcc00"/>
+    <text x="230" y="295" text-anchor="middle" fill="#000" font-family="Arial" font-size="10">Living</text>
+    
+    <rect x="270" y="275" width="60" height="30" rx="3" fill="#666"/>
+    <text x="300" y="295" text-anchor="middle" fill="#fff" font-family="Arial" font-size="10">Kitchen</text>
+    
+    <rect x="340" y="275" width="60" height="30" rx="3" fill="#ffcc00"/>
+    <text x="370" y="295" text-anchor="middle" fill="#000" font-family="Arial" font-size="10">Bedroom</text>
+  </g>
+  
+  <!-- 安全系统 -->
+  <text x="200" y="335" fill="#D4AF37" font-family="Arial" font-size="16">SECURITY STATUS</text>
+  <circle cx="220" cy="350" r="12" fill="#00ff00"/>
+  <text x="240" y="355" fill="#00ff00" font-family="Arial" font-size="14" font-weight="bold">ARMED - HOME</text>
+  
+  <!-- 控制按钮 -->
+  <g>
+    <rect x="200" y="420" width="80" height="40" rx="8" fill="#D4AF37"/>
+    <text x="240" y="445" text-anchor="middle" fill="#000" font-family="Arial" font-size="12" font-weight="bold">SCENES</text>
+    
+    <rect x="300" y="420" width="80" height="40" rx="8" fill="#333"/>
+    <text x="340" y="445" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="12" font-weight="bold">MUSIC</text>
+    
+    <rect x="400" y="420" width="80" height="40" rx="8" fill="#333"/>
+    <text x="440" y="445" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="12" font-weight="bold">CINEMA</text>
+    
+    <rect x="500" y="420" width="80" height="40" rx="8" fill="#333"/>
+    <text x="540" y="445" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="12" font-weight="bold">AWAY</text>
+  </g>
+  
+  <!-- 侧边物理按钮 -->
+  <rect x="670" y="150" width="15" height="60" rx="7" fill="#D4AF37"/>
+  <rect x="670" y="230" width="15" height="60" rx="7" fill="#D4AF37"/>
+  <rect x="670" y="310" width="15" height="60" rx="7" fill="#D4AF37"/>
+  <rect x="670" y="390" width="15" height="60" rx="7" fill="#D4AF37"/>
+  
+  <!-- 品牌信息区域 -->
+  <text x="400" y="535" text-anchor="middle" fill="#D4AF37" font-family="serif" font-size="24" font-weight="bold">Smart Home Control</text>
+  <text x="400" y="560" text-anchor="middle" fill="#999" font-family="Arial" font-size="16">Luxury Automation System</text>
+  
+  <!-- 装饰性网络连接图标 -->
+  <g stroke="#D4AF37" stroke-width="2" fill="none" opacity="0.6">
+    <circle cx="600" cy="160" r="8"/>
+    <circle cx="600" cy="160" r="12"/>
+    <circle cx="600" cy="160" r="16"/>
+    <text x="600" y="185" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="10">WiFi</text>
+  </g>
+  
+  <!-- 装饰性元素 -->
+  <g fill="#D4AF37" opacity="0.3">
+    <circle cx="120" cy="120" r="4"/>
+    <circle cx="680" cy="140" r="4"/>
+    <circle cx="100" cy="480" r="4"/>
+    <circle cx="720" cy="500" r="4"/>
+    <polygon points="60,300 70,280 80,300 70,320" />
+    <polygon points="720,300 730,280 740,300 730,320" />
+  </g>
+  
+  <!-- 电源指示 -->
+  <circle cx="620" cy="120" r="6" fill="#00ff00"/>
+  <text x="620" y="108" text-anchor="middle" fill="#D4AF37" font-family="Arial" font-size="10">PWR</text>
+</svg>

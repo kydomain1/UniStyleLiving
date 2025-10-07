@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-luxury-pearl text-luxury-charcoal font-sans;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .luxury-gradient {
+    @apply bg-gradient-to-br from-luxury-gold via-luxury-darkGold to-luxury-charcoal;
+  }
+  
+  .luxury-card {
+    @apply bg-white rounded-lg shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+  }
+  
+  .luxury-button {
+    @apply bg-luxury-gold hover:bg-luxury-darkGold text-white px-8 py-3 rounded-md font-semibold transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .luxury-button-outline {
+    @apply border-2 border-luxury-gold text-luxury-gold hover:bg-luxury-gold hover:text-white px-8 py-3 rounded-md font-semibold transition-all duration-300;
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8941F;
+}
+
+/* Article content styling */
+.article-content h1 {
+  @apply text-4xl font-bold mb-6 mt-8;
+}
+
+.article-content h2 {
+  @apply text-3xl font-bold mb-4 mt-6;
+}
+
+.article-content h3 {
+  @apply text-2xl font-semibold mb-3 mt-5;
+}
+
+.article-content p {
+  @apply text-lg leading-relaxed mb-4 text-gray-700;
+}
+
+.article-content ul, .article-content ol {
+  @apply ml-6 mb-4 text-lg text-gray-700;
+}
+
+.article-content li {
+  @apply mb-2;
+}
+
+.article-content strong {
+  @apply font-semibold text-luxury-charcoal;
+}
+
+.article-content a {
+  @apply text-luxury-gold hover:text-luxury-darkGold underline;
+}
+
